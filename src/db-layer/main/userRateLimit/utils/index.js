@@ -1,0 +1,15 @@
+module.exports = {
+  createUserRateLimit: require("./createUserRateLimit"),
+  getIdListOfUserRateLimitByField: require("./getIdListOfUserRateLimitByField"),
+  getUserRateLimitById: require("./getUserRateLimitById"),
+  getUserRateLimitAggById: require("./getUserRateLimitAggById"),
+  getUserRateLimitListByQuery: require("./getUserRateLimitListByQuery"),
+  getUserRateLimitStatsByQuery: require("./getUserRateLimitStatsByQuery"),
+  getUserRateLimitByQuery: require("./getUserRateLimitByQuery"),
+  updateUserRateLimitById: require("./updateUserRateLimitById"),
+  updateUserRateLimitByIdList: require("./updateUserRateLimitByIdList"),
+  updateUserRateLimitByQuery: require("./updateUserRateLimitByQuery"),
+  deleteUserRateLimitById: require("./deleteUserRateLimitById"),
+  deleteUserRateLimitByQuery: require("./deleteUserRateLimitByQuery"),
+  getUserRateLimitByUserId: require("./getUserRateLimitByUserId"),
+};

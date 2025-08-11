@@ -1,0 +1,605 @@
+{
+  "info": {
+    "name": "ks-admin-service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getRegistrationPolicy",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//registrationpolicies/:registrationPolicyId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "registrationpolicies",
+            ":registrationPolicyId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createRegistrationPolicy",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"Enum\",\n  \"setByUserId\": \"ID\",\n  \"updatedAtPolicy\": \"Date\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//registrationpolicies",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "registrationpolicies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateRegistrationPolicy",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"Enum\",\n  \"setByUserId\": \"ID\",\n  \"updatedAtPolicy\": \"Date\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//registrationpolicies/:registrationPolicyId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "registrationpolicies",
+            ":registrationPolicyId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteRegistrationPolicy",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//registrationpolicies/:registrationPolicyId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "registrationpolicies",
+            ":registrationPolicyId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getInvitation",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//invitations/:invitationId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "invitations",
+            ":invitationId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createInvitation",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"inviteCode\": \"String\",\n  \"email\": \"String\",\n  \"invitedByUserId\": \"ID\",\n  \"claimedByUserId\": \"ID\",\n  \"createdAtInvite\": \"Date\",\n  \"expiresAt\": \"Date\",\n  \"status\": \"Enum\",\n  \"usedAt\": \"Date\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//invitations",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "invitations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateInvitation",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"String\",\n  \"claimedByUserId\": \"ID\",\n  \"expiresAt\": \"Date\",\n  \"status\": \"Enum\",\n  \"usedAt\": \"Date\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//invitations/:invitationId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "invitations",
+            ":invitationId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteInvitation",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//invitations/:invitationId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "invitations",
+            ":invitationId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listInvitations",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//invitations",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "invitations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getUserRateLimit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//userratelimits/:userRateLimitId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userratelimits",
+            ":userRateLimitId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createUserRateLimit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"ID\",\n  \"rateLimitPerMinute\": \"Integer\",\n  \"rateLimitPerHour\": \"Integer\",\n  \"rateLimitPerDay\": \"Integer\",\n  \"enforceCustomRateLimits\": \"Boolean\",\n  \"lastModifiedByUserId\": \"ID\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//userratelimits",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userratelimits"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateUserRateLimit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"rateLimitPerMinute\": \"Integer\",\n  \"rateLimitPerHour\": \"Integer\",\n  \"rateLimitPerDay\": \"Integer\",\n  \"enforceCustomRateLimits\": \"Boolean\",\n  \"lastModifiedByUserId\": \"ID\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//userratelimits/:userRateLimitId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userratelimits",
+            ":userRateLimitId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteUserRateLimit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//userratelimits/:userRateLimitId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userratelimits",
+            ":userRateLimitId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listUserRateLimits",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//userratelimits",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userratelimits"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//complianceaudits/:complianceAuditId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "complianceaudits",
+            ":complianceAuditId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"auditType\": \"Enum\",\n  \"actorUserId\": \"ID\",\n  \"targetService\": \"String\",\n  \"status\": \"Enum\",\n  \"findings\": \"Object\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//complianceaudits",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "complianceaudits"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//complianceaudits/:complianceAuditId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "complianceaudits",
+            ":complianceAuditId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//complianceaudits/:complianceAuditId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "complianceaudits",
+            ":complianceAuditId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listComplianceAudits",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//complianceaudits",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "complianceaudits"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

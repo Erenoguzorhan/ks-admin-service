@@ -1,0 +1,15 @@
+module.exports = {
+  createInvitation: require("./createInvitation"),
+  getIdListOfInvitationByField: require("./getIdListOfInvitationByField"),
+  getInvitationById: require("./getInvitationById"),
+  getInvitationAggById: require("./getInvitationAggById"),
+  getInvitationListByQuery: require("./getInvitationListByQuery"),
+  getInvitationStatsByQuery: require("./getInvitationStatsByQuery"),
+  getInvitationByQuery: require("./getInvitationByQuery"),
+  updateInvitationById: require("./updateInvitationById"),
+  updateInvitationByIdList: require("./updateInvitationByIdList"),
+  updateInvitationByQuery: require("./updateInvitationByQuery"),
+  deleteInvitationById: require("./deleteInvitationById"),
+  deleteInvitationByQuery: require("./deleteInvitationByQuery"),
+  getInvitationByInviteCode: require("./getInvitationByInviteCode"),
+};

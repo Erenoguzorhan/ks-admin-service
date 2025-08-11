@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Service</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        padding: 20px;
+        background-color: #f4f4f4;
+        text-align: center;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        color: #333;
+      }
+      p {
+        color: #666;
+      }
+      ul {
+        list-style-type: none;
+        padding: 0;
+      }
+      li {
+        background: #eaeaea;
+        margin: 5px 0;
+        padding: 10px;
+        border-radius: 4px;
+      }
+      .download {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 15px;
+        background: #007bff;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+      }
+      .download:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <script>
+    async function logout() {
+      try {
+        const response = await fetch("/logout", {
+          method: "POST",
+          credentials: "include", // to send cookies if necessary
+          headers: {
+            "Content-Type": "application/json",
+          },
+        });
+        if (response.ok) {
+          window.location.href = "/login"; // redirect to login or home
+        } else {
+          alert("Logout failed");
+        }
+      } catch (err) {
+        console.error("Logout error:", err);
+      }
+    }
+  </script>
+  <body>
+    <div class="container">
+      <h1>Welcome to ks-admin Service</h1>
+      <p>
+        Provides admin-only endpoints for registration policy, invitation
+        workflow, user rate limits, platform compliance auditing, and user
+        management triggers. Excludes direct access to business data or user
+        PII.
+      </p>
+      <h2>Available Routes</h2>
+      <ul>
+        <li>
+          <strong>getRegistrationPolicy</strong> => GET
+          /registrationpolicies/:registrationPolicyId
+        </li>
+
+        <li>
+          <strong>createRegistrationPolicy</strong> => POST
+          /registrationpolicies
+        </li>
+
+        <li>
+          <strong>updateRegistrationPolicy</strong> => PATCH
+          /registrationpolicies/:registrationPolicyId
+        </li>
+
+        <li>
+          <strong>deleteRegistrationPolicy</strong> => DELETE
+          /registrationpolicies/:registrationPolicyId
+        </li>
+
+        <li>
+          <strong>getInvitation</strong> => GET /invitations/:invitationId
+        </li>
+
+        <li><strong>createInvitation</strong> => POST /invitations</li>
+
+        <li>
+          <strong>updateInvitation</strong> => PATCH /invitations/:invitationId
+        </li>
+
+        <li>
+          <strong>deleteInvitation</strong> => DELETE /invitations/:invitationId
+        </li>
+
+        <li><strong>listInvitations</strong> => GET /invitations</li>
+
+        <li>
+          <strong>getUserRateLimit</strong> => GET
+          /userratelimits/:userRateLimitId
+        </li>
+
+        <li><strong>createUserRateLimit</strong> => POST /userratelimits</li>
+
+        <li>
+          <strong>updateUserRateLimit</strong> => PATCH
+          /userratelimits/:userRateLimitId
+        </li>
+
+        <li>
+          <strong>deleteUserRateLimit</strong> => DELETE
+          /userratelimits/:userRateLimitId
+        </li>
+
+        <li><strong>listUserRateLimits</strong> => GET /userratelimits</li>
+
+        <li>
+          <strong>getComplianceAudit</strong> => GET
+          /complianceaudits/:complianceAuditId
+        </li>
+
+        <li>
+          <strong>createComplianceAudit</strong> => POST /complianceaudits
+        </li>
+
+        <li>
+          <strong>updateComplianceAudit</strong> => PATCH
+          /complianceaudits/:complianceAuditId
+        </li>
+
+        <li>
+          <strong>deleteComplianceAudit</strong> => DELETE
+          /complianceaudits/:complianceAuditId
+        </li>
+
+        <li><strong>listComplianceAudits</strong> => GET /complianceaudits</li>
+      </ul>
+      <a class="download" href="/swagger">Go to Swagger Page</a>
+      <br />
+      <a class="download" href="/getPostmanCollection" download
+        >Download Postman Collection</a
+      >
+      $loginInfo
+    </div>
+  </body>
+</html>
